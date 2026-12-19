@@ -1,0 +1,11 @@
+TCP localhost test
+Server output:
+Server is listening on 127.0.0.1 5000
+Connection accepted from ('127.0.0.1', <ephemeral-port>)
+Message from client: Hello Server
+Connection closed
+
+Client output:
+Connected to server 127.0.0.1 5000
+Enter a message: Server response: Acknowledgement: your message 'Hello Server' was received
+Connection closed

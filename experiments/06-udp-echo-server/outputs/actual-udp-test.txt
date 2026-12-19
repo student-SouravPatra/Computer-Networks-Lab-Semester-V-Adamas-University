@@ -1,0 +1,15 @@
+UDP localhost echo test
+Server output:
+UDP echo server listening on 127.0.0.1:12345
+Received from ('127.0.0.1', <ephemeral-port>): Hello UDP
+Received from ('127.0.0.1', <ephemeral-port>): Computer Networks Lab 6
+Received from ('127.0.0.1', <ephemeral-port>): exit
+Exit received. Server shutting down.
+
+Client output:
+Enter message (type exit to quit): Echo from server: Hello UDP
+Enter message (type exit to quit): Echo from server: Computer Networks Lab 6
+Enter message (type exit to quit): 
+UDP timeout test (live UDP socket without echo reply):
+Enter message (type exit to quit): No reply from server (timed out)
+Enter message (type exit to quit): 
