@@ -10,7 +10,7 @@
 [![Markdown](https://img.shields.io/badge/Docs-Markdown-000000?logo=markdown&logoColor=white)](./docs/)
 [![PDF Documentation](https://img.shields.io/badge/Documentation-PDF-BD3535)](./experiments/)
 
-A structured collection of six Computer Networks laboratory experiments for Semester V at Adamas University. The repository combines the original assignment PDFs with reproducible Python socket implementations, Cisco routing concepts, command references, technical explanations, and the original laboratory index.
+A structured collection of six Computer Networks laboratory experiments for Semester V at Adamas University. The repository combines the original assignment PDFs with reproducible Python socket implementations, Cisco routing concepts, command references, technical explanations, and a structured laboratory index.
 
 ## Academic Information
 
@@ -28,7 +28,6 @@ A structured collection of six Computer Networks laboratory experiments for Seme
 ## Table of Contents
 
 - [Laboratory Index](#laboratory-index)
-- [Experiment Directory](#experiment-directory)
 - [Technologies and Tools](#technologies-and-tools)
 - [Networking Concepts Covered](#networking-concepts-covered)
 - [Repository Structure](#repository-structure)
@@ -40,34 +39,16 @@ A structured collection of six Computer Networks laboratory experiments for Seme
 - [Author](#author)
 - [Academic Disclaimer](#academic-disclaimer)
 
-<h2>Laboratory Index</h2>
+## Laboratory Index
 
-<p align="center">
-  <a href="./assets/index/Computer-Networks-Laboratory-Index.png">
-    <img
-      src="./assets/index/Computer-Networks-Laboratory-Index.png"
-      alt="Computer Networks Laboratory Index - Adamas University"
-      width="650"
-    />
-  </a>
-</p>
-
-<p align="center">
-  <em>Computer Networks Laboratory — Semester V, Adamas University</em>
-</p>
-
-The public index copy redacts the university roll number and faculty signatures. The unmodified source is retained only in `.private/` and is excluded from Git.
-
-## Experiment Directory
-
-| No. | Experiment | Core Concepts | Documentation | PDF | Implementation |
-|---:|---|---|---|---|---|
-| 01 | Study of Different Types of Cables and Their Applications | Transmission media, copper, fiber, RJ-45 | [README](./experiments/01-networking-cables/README.md) | [PDF](./experiments/01-networking-cables/Experiment-01-Networking-Cables.pdf) | — |
-| 02 | Working of a Switch and a Hub Using Cisco Packet Tracer | OSI Layers 1–2, MAC forwarding, collision domains | [README](./experiments/02-switch-vs-hub/README.md) | [PDF](./experiments/02-switch-vs-hub/Experiment-02-Switch-vs-Hub.pdf) | [Diagrams](./experiments/02-switch-vs-hub/diagrams/) |
-| 03 | Study of Basic Network Commands | IP configuration, ping, ARP, DNS, routing | [README](./experiments/03-network-commands/README.md) | [PDF](./experiments/03-network-commands/Experiment-03-Network-Commands.pdf) | — |
-| 04 | Distance Vector Routing Using RIP | RIPv2, Bellman-Ford, routing tables, serial links | [README](./experiments/04-distance-vector-routing-rip/README.md) | [PDF](./experiments/04-distance-vector-routing-rip/Experiment-04-RIP-Routing.pdf) | [Configurations](./experiments/04-distance-vector-routing-rip/configurations/) |
-| 05 | TCP Client-Server Communication in Python | TCP, sockets, handshake, acknowledgements | [README](./experiments/05-tcp-client-server/README.md) | [PDF](./experiments/05-tcp-client-server/Experiment-05-TCP-Client-Server.pdf) | [server.py](./experiments/05-tcp-client-server/server.py) · [client.py](./experiments/05-tcp-client-server/client.py) |
-| 06 | UDP-Based Echo Server and Client Using Python Sockets | UDP, datagrams, echo, timeout handling | [README](./experiments/06-udp-echo-server/README.md) | [PDF](./experiments/06-udp-echo-server/Experiment-06-UDP-Echo-Server.pdf) | [udp_server.py](./experiments/06-udp-echo-server/udp_server.py) · [udp_client.py](./experiments/06-udp-echo-server/udp_client.py) |
+| No. | Experiment Title | Core Concepts | Documentation | Assignment |
+|:---:|---|---|:---:|:---:|
+| 01 | Study of Different Types of Cables and Their Applications | Transmission Media, Ethernet, Fiber Optics | [View README](./experiments/01-networking-cables/README.md) | [View PDF](./experiments/01-networking-cables/Experiment-01-Networking-Cables.pdf) |
+| 02 | Working of a Switch and a Hub Using Cisco Packet Tracer | Network Devices, MAC Addressing, Frame Forwarding | [View README](./experiments/02-switch-vs-hub/README.md) | [View PDF](./experiments/02-switch-vs-hub/Experiment-02-Switch-vs-Hub.pdf) |
+| 03 | Study of Basic Network Commands | TCP/IP, DNS, ICMP, Network Diagnostics | [View README](./experiments/03-network-commands/README.md) | [View PDF](./experiments/03-network-commands/Experiment-03-Network-Commands.pdf) |
+| 04 | Distance Vector Routing Using RIP | Dynamic Routing, RIPv2, Cisco IOS | [View README](./experiments/04-distance-vector-routing-rip/README.md) | [View PDF](./experiments/04-distance-vector-routing-rip/Experiment-04-RIP-Routing.pdf) |
+| 05 | TCP Client-Server Communication in Python | TCP, Socket Programming, Client-Server Architecture | [View README](./experiments/05-tcp-client-server/README.md) | [View PDF](./experiments/05-tcp-client-server/Experiment-05-TCP-Client-Server.pdf) |
+| 06 | UDP-Based Echo Server and Client Using Python Sockets | UDP, Datagram Communication, Echo Server | [View README](./experiments/06-udp-echo-server/README.md) | [View PDF](./experiments/06-udp-echo-server/Experiment-06-UDP-Echo-Server.pdf) |
 
 ## Technologies and Tools
 
@@ -94,9 +75,6 @@ The public index copy redacts the university roll number and faculty signatures.
 D:\cn\
 ├── README.md
 ├── .gitignore
-├── assets/
-│   └── index/
-│       └── Computer-Networks-Laboratory-Index.png
 ├── experiments/
 ├── docs/
 ├── .private/
