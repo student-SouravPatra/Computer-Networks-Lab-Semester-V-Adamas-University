@@ -1,4 +1,4 @@
-# Experiment 3: Study of Basic Network Commands
+# Experiment 03 – Basic Network Commands | ADAMAS UNIVERSITY
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# Network Commands Reference
+# Network Commands Reference | ADAMAS UNIVERSITY
 
 This reference distinguishes Windows commands from Linux and macOS equivalents. Exact availability varies by operating system and package installation.
 

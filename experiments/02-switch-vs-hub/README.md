@@ -1,4 +1,4 @@
-# Experiment 2: Working of a Switch and a Hub Using Cisco Packet Tracer
+# Experiment 02 – Switch vs Hub | ADAMAS UNIVERSITY
 
 ## Overview
 

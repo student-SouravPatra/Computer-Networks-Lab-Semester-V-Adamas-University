@@ -1,4 +1,4 @@
-# Experiment 1: Study of Different Types of Cables and Their Applications
+# Experiment 01 – Networking Cables | ADAMAS UNIVERSITY
 
 ## Overview
 

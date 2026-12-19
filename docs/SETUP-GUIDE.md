@@ -1,4 +1,4 @@
-# Setup Guide
+# Setup Guide | ADAMAS UNIVERSITY
 
 ## Python 3
 
@@ -89,8 +89,8 @@ Do not terminate another user's or unrelated process.
 After the repository is published:
 
 ```powershell
-git clone https://github.com/student-SouravPatra/Computer-Networks-Lab-Semester-V.git
-cd Computer-Networks-Lab-Semester-V
+git clone https://github.com/student-SouravPatra/Computer-Networks-Lab-Semester-V-Adamas-University.git
+cd Computer-Networks-Lab-Semester-V-Adamas-University
 ```
 
 ## TCP Test

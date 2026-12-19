@@ -1,4 +1,4 @@
-# Experiment 6: UDP-Based Echo Server and Client Using Python Sockets
+# Experiment 06 – UDP Echo Server and Client | ADAMAS UNIVERSITY
 
 ## Overview
 

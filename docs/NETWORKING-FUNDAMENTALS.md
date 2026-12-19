@@ -1,4 +1,4 @@
-# Networking Fundamentals
+# Networking Fundamentals | ADAMAS UNIVERSITY
 
 ## OSI Model
 
