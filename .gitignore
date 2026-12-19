@@ -1,0 +1,36 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment and credential files
+.env
+.env.*
+!.env.example
+
+# Private originals and working files
+.private/
+.work/
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+~$*
+
+# Archives
+*.zip
+Computer-Networks-Lab-Assignments.zip
+
+# Private original laboratory index
+/Computer-Networks-Laboratory-Index.png
+
+# Operating system and IDE files
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
